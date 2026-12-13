@@ -62,21 +62,18 @@ https://shorten.is/nba1aa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin2.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin2.formaturamaxi.com.br/nba.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba1.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KnHvZke.png" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- Boston Celtics vs Brooklyn Nets | 4:00 AM 🇵🇭
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; en-US; rv:136.0) Gecko/20221719 Firefox/136.0
-#EXTVLCOPT:http-origin=https://gooz.aapmains.net
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://shorten.is/nba1cc
 
 #EXTINF:-1 tvg-logo="https://frontofficesports.com/wp-content/uploads/2018/03/48ccb3b763a14cbaa90c60a3234340e8.jpg" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- Boston Celtics vs Brooklyn Nets | 4:00 AM 🇵🇭
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin.formaturamaxi.com.br/nba.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba1.m3u8
 
 
 # Toronto Raptors vs Oklahoma City Thunder
@@ -90,21 +87,18 @@ https://shorten.is/nba2aa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin2.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin2.formaturamaxi.com.br/nba2.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba2.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KnHvZke.png" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- Toronto Raptors vs Oklahoma City Thunder | 4:30 AM 🇵🇭
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; en-US; rv:136.0) Gecko/20221719 Firefox/136.0
-#EXTVLCOPT:http-origin=https://gooz.aapmains.net
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://shorten.is/nba2cc
 
 #EXTINF:-1 tvg-logo="https://frontofficesports.com/wp-content/uploads/2018/03/48ccb3b763a14cbaa90c60a3234340e8.jpg" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- Toronto Raptors vs Oklahoma City Thunder | 4:30 AM 🇵🇭
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin.formaturamaxi.com.br/nba2.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba2.m3u8
 
 
 # Detroit Pistons vs Indiana Pacers
@@ -118,21 +112,18 @@ https://shorten.is/nba3aa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin2.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin2.formaturamaxi.com.br/nba3.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba3.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KnHvZke.png" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- Detroit Pistons vs Indiana Pacers | 6:00 AM 🇵🇭
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; en-US; rv:136.0) Gecko/20221719 Firefox/136.0
-#EXTVLCOPT:http-origin=https://gooz.aapmains.net
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://shorten.is/nba3cc
 
 #EXTINF:-1 tvg-logo="https://frontofficesports.com/wp-content/uploads/2018/03/48ccb3b763a14cbaa90c60a3234340e8.jpg" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- Detroit Pistons vs Indiana Pacers | 6:00 AM 🇵🇭
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin.formaturamaxi.com.br/nba3.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba3.m3u8
 
 
 # Houston Rockets vs Chicago Bulls
@@ -146,21 +137,19 @@ https://shorten.is/nba4aa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin2.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin2.formaturamaxi.com.br/nba4.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba4.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KnHvZke.png" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- Houston Rockets vs Chicago Bulls | 7:00 AM 🇵🇭
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; en-US; rv:136.0) Gecko/20221719 Firefox/136.0
-#EXTVLCOPT:http-origin=https://gooz.aapmains.net
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://shorten.is/nba4cc
 
 #EXTINF:-1 tvg-logo="https://frontofficesports.com/wp-content/uploads/2018/03/48ccb3b763a14cbaa90c60a3234340e8.jpg" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- Houston Rockets vs Chicago Bulls | 7:00 AM 🇵🇭
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin.formaturamaxi.com.br/nba4.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba4.m3u8
 
 
 # LA Clippers vs San Antonio Spurs
@@ -174,21 +163,18 @@ https://shorten.is/nba5aa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin2.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin2.formaturamaxi.com.br/nba5.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba5.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KnHvZke.png" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- LA Clippers vs San Antonio Spurs | 8:00 AM 🇵🇭
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; en-US; rv:136.0) Gecko/20221719 Firefox/136.0
-#EXTVLCOPT:http-origin=https://gooz.aapmains.net
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://shorten.is/nba5cc
 
 #EXTINF:-1 tvg-logo="https://frontofficesports.com/wp-content/uploads/2018/03/48ccb3b763a14cbaa90c60a3234340e8.jpg" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- LA Clippers vs San Antonio Spurs | 8:00 AM 🇵🇭
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin.formaturamaxi.com.br/nba5.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba5.m3u8
 
 
 # New Orleans Pelicans vs Sacramento Kings
@@ -202,21 +188,20 @@ https://shorten.is/nba6aa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin2.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin2.formaturamaxi.com.br/nba6.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba6.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KnHvZke.png" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- New Orleans Pelicans vs Sacramento Kings | 10:00 AM 🇵🇭
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; en-US; rv:136.0) Gecko/20221719 Firefox/136.0
-#EXTVLCOPT:http-origin=https://gooz.aapmains.net
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://shorten.is/nba6cc
 
 #EXTINF:-1 tvg-logo="https://frontofficesports.com/wp-content/uploads/2018/03/48ccb3b763a14cbaa90c60a3234340e8.jpg" group-title="🏀 NBA LEAGUE PASS ",NBA🏀- New Orleans Pelicans vs Sacramento Kings | 10:00 AM 🇵🇭
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
-#EXTHTTP:{"Host":"admin.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
-https://admin.formaturamaxi.com.br/nba6.m3u8
+#EXTHTTP:{"Host":"tedesco.formaturamaxi.com.br","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0","Accept":"*/*","Accept-Language":"en-US","Accept-Encoding":"gzip, deflate, br, zstd","Origin":"https://roxiestreams.info","Connection":"keep-alive","Referer":"https://roxiestreams.info/","Sec-Fetch-Dest":"empty","Sec-Fetch-Mode":"cors","Sec-Fetch-Site":"cross-site"}
+https://tedesco.formaturamaxi.com.br/nba6.m3u8
+
+
 
 
 
