@@ -763,8 +763,8 @@ http://136.239.158.30:6610/001/2/ch00000090990000001254/manifest.mpd?AuthInfo=v8
 ##EXTVLCOPT:http-referrer=https://www.iwanttfc.com/
 ##EXTVLCOPT:http-origin=https://www.iwanttfc.com
 ##KODIPROP:inputstream.adaptive.license_key=58d0e56991194043b8fb82feb4db7276:c116c612201e178193693eced13d7319
-##EXTINF:-1 tvg-id="cinemaonetfc" tvg-name="CINEMAONE TFC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0Uon_6NqhJkBIgWbOh3I_xdccJuXCRcK3gw&s" group-title="🇵🇭 PHILIPPINES CHANNEL", CINEMAONE Global
-
+#EXTINF:-1 tvg-id="cinemaonetfc" tvg-name="CINEMAONE TFC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0Uon_6NqhJkBIgWbOh3I_xdccJuXCRcK3gw&s" group-title="🇵🇭 PHILIPPINES CHANNEL", CINEMAONE Global
+http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
 ##https://c.honor-tv.42web.io/stream/ph/cinemaone/master.m3u8?u=honortv&p=b69f5a41f79712041caed2b676cb8c40148bce33eddb3472c786c97a557c0793
 ##https://amg01006-abs-cbn-cinemaoneabscbn-abscbnono-ad-im.amagi.tv/playlist/amg01006-abs-cbn-cinemaone-hls-abscbnono/playlist.m3u8
 ##https://d9rpesrrg1bdi.cloudfront.net/out/v1/93b9db7b231d45f28f64f29b86dc6c65/index.mpd
